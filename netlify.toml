@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Only production deploys change the database. Preview deploys build without migrating.
+[context.production]
+  command = "npm run db:migrate && npm run build"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

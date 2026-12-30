@@ -1,0 +1,19 @@
+ALTER TABLE "activities" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "audit_logs" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "certificates" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "collection_centres" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "contact_messages" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "donations" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "events" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "gallery" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "impact_records" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "notifications" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "password_resets" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "profiles" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "rate_limits" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "registrations" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "sessions" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "site_settings" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "users" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "volunteer_applications" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "volunteer_records" ENABLE ROW LEVEL SECURITY;
